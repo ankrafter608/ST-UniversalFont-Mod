@@ -1,0 +1,38 @@
+<div id="universal-font-loader-settings" class="inline-drawer">
+    <div class="inline-drawer-header">
+        <i class="inline-drawer-icon fa-solid fa-font"></i>
+        <div class="inline-drawer-header-label">Universal Font Loader</div>
+        <div class="inline-drawer-header-arrow fa-solid fa-circle-chevron-down"></div>
+    </div>
+    <div class="inline-drawer-content">
+        <div class="setup_item">
+            <div class="description">Select Font:</div>
+            <div class="flex-container">
+                <select id="universal-font-family-select" class="text_pole flex1">
+                    <option value="default">System Default</option>
+                </select>
+                <div id="universal-font-delete-btn" class="menu_button menu_button_icon fa-solid fa-trash-can" title="Delete selected font"></div>
+            </div>
+        </div>
+        
+        <div class="setup_item">
+            <div class="description">Upload New Font:</div>
+            <div class="flex-container">
+                <div id="universal-font-upload-btn" class="menu_button flex1">
+                    <i class="fa-solid fa-file-upload"></i>
+                    <span>Upload .ttf / .woff2</span>
+                </div>
+                <input type="file" id="universal-font-file-input" accept=".ttf,.woff2" style="display: none;">
+            </div>
+        </div>
+
+        <div class="setup_item">
+            <div class="description">Font Size (rem):</div>
+            <input type="number" id="universal-font-size-input" class="text_pole" step="0.05" min="0.5" max="2.0">
+        </div>
+        
+        <div class="setup_item">
+            <small>Uploaded fonts are saved in your SillyTavern settings.</small>
+        </div>
+    </div>
+</div>
